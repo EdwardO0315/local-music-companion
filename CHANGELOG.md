@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-17
+
+### Added
+- Default, light, and custom background and accent colors, saved locally.
+- App version display and optional startup or manual update checks, with a link to the official download page.
+- Optional custom destination names for individual songs, albums, and Spotify playlists.
+
+### Fixed
+- Aligned the Add to list, Load, and Import controls with the Spotify input.
+
 ## [1.0.2] - 2026-12-16
 
 ### Fixed

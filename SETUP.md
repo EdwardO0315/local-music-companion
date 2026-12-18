@@ -8,8 +8,8 @@ The app downloads and manages its own copy of the Soulseek client the first time
 
 1. Go to the [latest release](https://github.com/EdwardO0315/local-music-companion/releases/latest).
 2. Download one of:
-   - `Local-Music-Companion-<version>-Windows-x64-nsis.exe` — installs the app (no admin rights needed).
-   - `Local-Music-Companion-<version>-Windows-x64-portable.exe` — runs without installing; keep it anywhere (e.g. a USB stick).
+   - `Local-Music-Companion-<version>-Windows-Setup.exe` — installs the app (no admin rights needed).
+   - `Local-Music-Companion-<version>-Windows-Portable.exe` — runs without installing; keep it anywhere (e.g. a USB stick).
 3. Run it. Because the app is not code-signed yet, Windows SmartScreen may show "Windows protected your PC": click **More info → Run anyway**.
 4. If Windows Firewall asks about network access, click **Allow**.
 5. Open **Local Music Companion** from the Start menu (installer version).
@@ -34,7 +34,8 @@ To uninstall: drag the app from Applications to the Trash.
 1. **Connect:** enter your Soulseek username and password and click **Connect**. Tick *Remember login* to skip this next time (it is stored encrypted by your operating system). The first connection takes a minute while the client downloads.
 2. **Device & quality:** pick your device (Rockbox, iTunes / Apple device, or Generic player), your preferred audio format, and the folder to save music to. For a Rockbox iPod, connect it in disk mode and use **Detect**, then choose its music folder.
 3. **Add music:** type an artist and/or title (choose Song or Album), or paste a Spotify playlist link and click **Load**, or import a `.txt` list.
-4. **Search & download:** click **Search for matches**, tick what you want (use Next/Previous result to see alternatives), and click **Download selected**.
+4. **Search & download:** click **Search for matches**, tick what you want (use Next/Previous result to see alternatives), choose an automatic or custom destination folder name, and click **Download selected**.
+5. **Appearance & updates:** choose a theme and, if desired, enable update checks at startup. Checks contact GitHub; available updates are downloaded and installed manually.
 
 More detail is in the [user guide](docs/USER-GUIDE.md).
 
